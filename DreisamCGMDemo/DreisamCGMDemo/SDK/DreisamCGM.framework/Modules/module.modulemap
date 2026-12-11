@@ -1,0 +1,6 @@
+framework module DreisamCGM {
+  umbrella header "DreisamCGM.h"
+  export *
+
+  module * { export * }
+}
